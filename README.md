@@ -81,12 +81,4 @@ The Alex dashboard provides an intuitive interface for interacting with AI-power
 
 Alex AI Legal Assistant provides AI-assisted legal information and research support. It is **not a substitute for professional legal advice**. Always verify important legal information with authoritative legal sources or a qualified legal professional.
 
-## 👨‍💻 Author
 
-**Ashutosh Singh**
-
-AI & Machine Learning Engineer
-
----
-
-⭐ If you find Alex AI Legal Assistant useful, consider starring the repository.
